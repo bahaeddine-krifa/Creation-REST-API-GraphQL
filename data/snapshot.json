@@ -1,0 +1,40 @@
+{
+  "users": [
+    {
+      "id": "e6d4e3be-5092-43d9-acd9-dd005cc5b550",
+      "name": "amor Krifa",
+      "email": "amor@gmail.com",
+      "password": "000000"
+    },
+    {
+      "id": "112cf284-a48b-4517-abbf-ad0ff3f36658",
+      "name": "leila Krifa",
+      "email": "leila@gmail.com",
+      "password": "987456"
+    },
+    {
+      "id": "9ea89a61-8f0a-4453-8afe-b788df794b16",
+      "name": "nedra Krifa",
+      "email": "nedra@gmail.com",
+      "password": "123456"
+    }
+  ],
+  "devices": [
+    {
+      "id": "41193373-e755-4352-a5a3-ffddcb5028b3",
+      "userId": "e6d4e3be-5092-43d9-acd9-dd005cc5b550",
+      "name": "MacBook Pro",
+      "type": "laptop",
+      "serialNumber": "SN-12345",
+      "status": "active"
+    },
+    {
+      "id": "a3e9a87b-4674-4f13-896a-1005c5a0f627",
+      "userId": "e6d4e3be-5092-43d9-acd9-dd005cc5b550",
+      "name": "MacBook Pro",
+      "type": "laptop",
+      "serialNumber": "SN-12346",
+      "status": "active"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "1b81cd1e-5a1a-47ee-9834-155f9b55e7a2",
+    "name": "amor Krifa",
+    "email": "amor@gmail.com",
+    "password": "000000"
+  },
+  {
+    "id": "02e6275b-79c7-4279-8c39-00b5640c6353",
+    "name": "Bahaeddine Krifa",
+    "email": "bahaeddineKrifa@gmail.com",
+    "password": "123456"
+  },
+  {
+    "id": "1d5bb5df-8ec3-45b5-bf01-e0501605c6b1",
+    "name": "nedra Krifa",
+    "email": "nedra@gmail.com",
+    "password": "159357"
+  }
+]
